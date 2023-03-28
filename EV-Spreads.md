@@ -23,3 +23,6 @@ Note that some very specific spreads will still not fit within the 5 digit limit
 4. The Trashmon should have a nickname of "SSSSSS6428BA" to ensure we keep the stats set by the first name and apply the last 3 stats
 
 There are yet extremely unlikely spreads that a user may encounter that will still not be possible with only 2 names. Encourage the user to attempt to split the name up, following the 2 character hex pairs for each stat, in a manner that works. If not possible, they will have to split the name into 3 parts and complete the trade over 2 bot encounters to apply the spread.
+
+## Pokémon You Can't Nickname
+If for some reason you are unable to nickname the Pokémon you wish to apply an EV spread to, you can follow the instructions for applying a specific EV spread above. The nickname in this case will be given to the Trashmon, meaning that doing spreads that require multiple nicknames will require multiple trades with the bot.
