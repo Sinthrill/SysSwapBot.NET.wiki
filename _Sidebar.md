@@ -1,5 +1,4 @@
 ## [Home](https://github.com/Sinthrill/SysSwapBot.NET/wiki)
-***
 
 ### Cloning Features
 * Basic Changes
