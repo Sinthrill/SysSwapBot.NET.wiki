@@ -1,4 +1,4 @@
-A user has two different methods that can be used to apply an EV spread to a Pokémon while following the process in [Generic Cloning](https://github.com/Sinthrill/SysSwapBot.NET/wiki/Generic-Cloning), outlined below.
+A user has two different methods that can be used to apply an EV spread to a Pokémon while following the process in [Generic Cloning](https://github.com/Sinthrill/SysSwapBot.NET/wiki/Generic-Cloning), outlined below. All EV Spread methods will clear the nickname of the Pokémon offered back to the user.
 
 All EV Spread nicknames follow the stat order of HP, ATK, DEF, Speed, SPAtk, SPDef.
 
