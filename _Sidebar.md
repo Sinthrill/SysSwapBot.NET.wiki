@@ -1,6 +1,7 @@
 # [Home](https://github.com/Sinthrill/SysSwapBot.NET/wiki)
 
-### [Cloning](https://github.com/Sinthrill/SysSwapBot.NET/wiki/Generic-Cloning) Features
+### Cloning Features
+* [Generic Cloning](https://github.com/Sinthrill/SysSwapBot.NET/wiki/Generic-Cloning)
 * Basic Changes
   * [Tera Type Swapping](https://github.com/Sinthrill/SysSwapBot.NET/wiki/Basic-Changes#tera-type-swapping)
   * [Ball Swapping](https://github.com/Sinthrill/SysSwapBot.NET/wiki/Basic-Changes#ball-swapping)
