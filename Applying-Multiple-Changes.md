@@ -5,7 +5,7 @@ If a user is performing a Tera Type Swap or a Ball Swap and wishes to perform th
 * Having the Pokémon hold a Steel Tera Shard and have the nickname "Nest"
 * Having the Pokémon hold a Nest Ball and have the nickname "Steel"
 
-Note that a user can nickname their Pokémon "Poke" to have the bot apply a Poké Ball due to not having an acute e available to enter.
+Note that a user can nickname their Pokémon "Poke" to have the bot apply a Poké Ball due to not having an acute e available to enter. Nicknames will be cleared on the clone offered to the user.
 
 ## EV Spreads with Tera Type or Ball Swaps
 The user can simply follow the EV spread instructions normally and apply the nickname to the Pokémon holding the item for the other swap type. Using the Trashmon to utilize spreads that require two nicknames still functions normally.
