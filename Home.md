@@ -8,7 +8,7 @@ SysSwapBot is a fork of [SysBot](https://github.com/kwsch/SysBot.NET) and provid
 * EV Spreads: Allows the user to specify an EV spread via nickname and have it be applied to the clone
 * Set Genning: Uses a web frontend to allow the user to select various Pokémon information and have one generated for them
 
-More details for each feature can be found in the sidebar
+More details for each feature can be found in the sidebar. The Genning and EV spread features utilize a user-facing website to aid in creating the nicknames for the user to use. This site can be found at [SysSwapBotSite](https://sinthrill.github.io/SysSwapBotSite/)
 
 ## Additional Changes
 There are other minor changes made to the functionality of the bot for SV, such as
