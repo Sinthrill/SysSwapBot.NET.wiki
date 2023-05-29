@@ -6,6 +6,11 @@ Have the desired Pokémon be holding a Tera Shard for the type they wish the clo
 ## Ball Swapping
 Have the desired Pokémon be holding the Ball they wish it to appear caught in.
 
+## OT Info Swapping
+Have the desired Pokémon be holding the item set by the host in the configuration. Default is a Burn Heal.
+
+This reads the OT information of the trade partner and applies it within reason. Prior generation Pokémon and those only obtainable with the other game origin (currently only Miraidon and Koraidon in SV) will be applied with your OT Name, Language, and Gender, but the origin game will be what is required and the TID and SID will be randomized.
+
 ## Nickname Removal
 Have the desired Pokémon be holding the item set by the host in the configuration. Default is a Poké Doll.
 
