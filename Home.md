@@ -3,6 +3,7 @@ SysSwapBot is a fork of [SysBot](https://github.com/kwsch/SysBot.NET) and provid
 * Generic Cloning: Makes a duplicate of the Pokémon and offers it to the user
 * Tera Type Swapping: Changes the Tera Type Override the clone has
 * Ball Swapping: Changes what Ball the clone appears caught in
+* OT Info Swapping: Changes the OT information of the clone
 * Nickname Removal: Allows removal of a Nickname and relevant flags
 * Item Swap: Changes the held item the clone has
 * EV Spreads: Allows the user to specify an EV spread via nickname and have it be applied to the clone
@@ -16,4 +17,4 @@ There are other minor changes made to the functionality of the bot for SV, such 
 * An experimental feature that allows a user to have a set number of bot interactions per encounter, determined by the host
 * Having trade cooldown only begin on a successful trade, unless the user is on cooldown already
 * The ability to adjust cooldown and both idle method trade codes through Discord integration
-* Automatically banning users after a set number of connections during their cooldown
+* Automatically banning users after a set number of connections during their cooldown (spamming the bot)
