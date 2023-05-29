@@ -1,14 +1,9 @@
-A user is able to apply more than one change to a Pokémon in a single encounter with the bot. The features available for this are the [Tera Type Swapping](https://github.com/Sinthrill/SysSwapBot.NET/wiki/Basic-Changes#tera-type-swapping), [Ball Swapping](https://github.com/Sinthrill/SysSwapBot.NET/wiki/Basic-Changes#ball-swapping), and [EV Spreads](https://github.com/Sinthrill/SysSwapBot.NET/wiki/EV-Spreads).
+A user is able to apply more than one change to a Pokémon in a single encounter with the bot. It is now possible to perform nearly any combination of requests in the same trade, so long as there is a remaining trigger for that method available on either the Requestmon or the Trashmon. The Trashmon is unable to be used for Distribution, Genning, and Nickname Clearing requests.
 
 ## Tera Type and Ball Swaps
-If a user is performing a Tera Type Swap or a Ball Swap and wishes to perform the other as well at the same time, their offer should be nicknamed the first word of the item that would be held. An example would be changing a Pokémon to Steel Tera Type and appear caught in a Nest Ball. The user has the choice of either
-* Having the Pokémon hold a Steel Tera Shard and have the nickname "Nest"
-* Having the Pokémon hold a Nest Ball and have the nickname "Steel"
+If a user wishes to perform a Tera type or Ball swap and the held item slot is already occupied on both mons shown to the bot, the nickname of either can be set to trigger those swaps. Have the Pokémon be nicknamed the first word of the item that would normally be used to make the request. So "Steel" if you wish to change a Pokémon to Steel Tera type. If a request is made that uses the nickname of the Pokémon being cloned, it will be cleared on the clone.
 
 Note that a user can nickname their Pokémon "Poke" to have the bot apply a Poké Ball due to not having an acute e available to enter. Nicknames will be cleared on the clone offered to the user.
 
 ## EV Spreads with Tera Type or Ball Swaps
-The user can simply follow the EV spread instructions normally and apply the nickname to the Pokémon holding the item for the other swap type. Using the Trashmon to utilize spreads that require two nicknames still functions normally.
-
-## 3-in-1 Swaps
-The user should follow the instructions outlined above for [Tera Type and Ball Swaps](https://github.com/Sinthrill/SysSwapBot.NET/wiki/Applying-Multiple-Changes#tera-type-and-ball-swaps) and have the nickname for the EV spread be given to the Trashmon. Note that using this method will not allow the use of multi-nickname EV spreads to be completed in a single trade.
+The user can simply follow the EV spread instructions normally and apply the nickname to either of the Pokémon. If the spread requires two nicknames to be used, apply the first nickname to the Requestmon and the second to the Trashmon as normal. Note that if you are trying to do a two nickname EV spread and one of the nicknames is already in use for a different feature, it won't be possible to do in a single trade.
