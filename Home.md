@@ -18,3 +18,4 @@ There are other minor changes made to the functionality of the bot for SV, such 
 * Having trade cooldown only begin on a successful trade, unless the user is on cooldown already
 * The ability to adjust cooldown and both idle method trade codes through Discord integration
 * Automatically banning users after a set number of connections during their cooldown (spamming the bot)
+* Enhanced Blacklist and Whitelist features. Includes timed additions to the list that automatically expire
