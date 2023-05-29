@@ -5,6 +5,7 @@
 * Basic Changes
   * [Tera Type Swapping](https://github.com/Sinthrill/SysSwapBot.NET/wiki/Basic-Changes#tera-type-swapping)
   * [Ball Swapping](https://github.com/Sinthrill/SysSwapBot.NET/wiki/Basic-Changes#ball-swapping)
+  * [OT Info Swapping](https://github.com/Sinthrill/SysSwapBot.NET/wiki/Basic-Changes#ot-info-swapping)
   * [Nickname Removal](https://github.com/Sinthrill/SysSwapBot.NET/wiki/Basic-Changes#nickname-removal)
   * [Held Item Swapping](https://github.com/Sinthrill/SysSwapBot.NET/wiki/Basic-Changes#held-item-swapping)
 
